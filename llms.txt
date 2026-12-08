@@ -7,7 +7,9 @@ layer, not another implementation or copy of the Host and plugin manuals.
 
 1. For first-time product setup, read [CordisX adoption](https://raw.githubusercontent.com/cordisx/cordisx/main/llms.txt).
    Skip setup already completed in this task.
-2. For a specific question or operation (including Unified Agent Control Plane
+2. For a specific question or operation (including opening the Codex Desktop
+   bottom-left Web Manager modal above the usage quota indicator or its direct
+   browser `webOrigin` fallback via `cordisx status`, Unified Agent Control Plane
    `cordisx task` / `/control-plane/v1`, paired SSH workspaces, managed-service
    Host policy, standalone services, Marketplace plugins, or `@cordisx/protocol`
    contracts), choose the smallest relevant entry in [the Skill and documentation index](skills/index.md).
