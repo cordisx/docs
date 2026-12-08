@@ -15,7 +15,7 @@ const translations = {
     hostKicker: 'HOST / CORDISX',
     hostTitle: 'CordisX host guide',
     hostDescription:
-      'Unified Agent Control Plane, multi-runtime CLI and services, SSH workspaces, and the local Codex Desktop host.',
+      'Unified Agent Control Plane, multi-runtime CLI and services, SSH workspaces, and the Codex Desktop bottom-left Web Manager modal (with direct browser fallback).',
     protocolKicker: 'CONTRACT / PROTOCOL',
     protocolTitle: 'Extension protocol',
     protocolDescription:
@@ -29,7 +29,7 @@ const translations = {
     footerIntro: 'An extensible layer for the AI coding workspace you already trust.',
     footerTitle: 'Unofficial, local, and opt-in.',
     footerDescription:
-      'CordisX brings plugins into Codex Desktop without replacing your tools, projects, conversations, or agent loop.',
+      'CordisX brings plugins into Codex Desktop via the bottom-left rail modal (above the usage quota ring) and local Web Manager without replacing your tools, projects, conversations, or agent loop.',
     footerSafety:
       'Plugins currently run as trusted renderer code. Sandboxing, signed packages, and enforced permissions are not yet available—review source before enabling an extension.',
     copyright: '© 2026 CordisX. Open source.',
@@ -49,7 +49,8 @@ const translations = {
     homeLabel: '返回 CordisX 首页',
     hostKicker: 'HOST / CORDISX',
     hostTitle: 'CordisX Host 指南',
-    hostDescription: '了解统一智能体控制面、多运行时 CLI 与后台服务、远程 SSH 工作区以及本地 Codex Desktop Host。',
+    hostDescription:
+      '了解统一智能体控制面、多运行时 CLI 与后台服务、远程 SSH 工作区，以及 Codex Desktop 左下角（额度上方）网页管理端弹窗与浏览器直连回退方式。',
     protocolKicker: '契约 / 协议',
     protocolTitle: '扩展协议',
     protocolDescription: '查看版本化控制面与插件契约、JSON Schema、兼容性以及一致性校验指南。',
@@ -61,7 +62,8 @@ const translations = {
     registryDescription: '查看允许进入本站的文档来源仓库。',
     footerIntro: '为你已经信任的 AI 编程工作区增加可扩展能力。',
     footerTitle: '非官方、本地运行、由你启用。',
-    footerDescription: 'CordisX 将插件带入 Codex Desktop，同时保留你现有的工具、项目、对话和智能体工作流。',
+    footerDescription:
+      'CordisX 通过左下角额度上方的应用内弹窗与本地网页版管理端将插件带入 Codex Desktop，同时保留你现有的工具、项目、对话和智能体工作流。',
     footerSafety: '插件目前以受信任的渲染器代码运行，暂不提供沙箱、签名包或强制权限控制；启用扩展前请先审查源码。',
     copyright: '© 2026 CordisX。开源项目。',
     preferencesLabel: '显示偏好',
