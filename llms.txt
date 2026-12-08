@@ -7,10 +7,13 @@ layer, not another implementation or copy of the Host and plugin manuals.
 
 1. For first-time product setup, read [CordisX adoption](https://raw.githubusercontent.com/cordisx/cordisx/main/llms.txt).
    Skip setup already completed in this task.
-2. For a specific question, choose the smallest relevant entry in [the Skill and documentation index](skills/index.md).
+2. For a specific question or operation (including Unified Agent Control Plane
+   `cordisx task` / `/control-plane/v1`, paired SSH workspaces, managed-service
+   Host policy, standalone services, Marketplace plugins, or `@cordisx/protocol`
+   contracts), choose the smallest relevant entry in [the Skill and documentation index](skills/index.md).
 3. Use the installed `cordisx` entry when available. It selects standard Docs,
-   user-experience Q&A, or Plugin Dev as needed. Reading this portal does not
-   require installing Skills; startup manages the Skills bundled by that Host
+   user-experience Q&A, Control Plane operations, or Plugin Dev as needed. Reading this portal does not
+   require installing Skills; startup and `cordisx skills update` manage the Skills bundled by that Host
    release. [Skill availability](https://raw.githubusercontent.com/cordisx/docs/main/.agents/docs/install-docs-skill.md) covers
    older releases and optional standalone use.
 
